@@ -4,7 +4,7 @@
 ![Works with Chrome](https://img.shields.io/badge/Chrome_%26_Chromium-Supported-FF6B35?style=for-the-badge&logo=googlechrome&logoColor=white)
 ![Local and private](https://img.shields.io/badge/100%25-Local_%26_Private-6A5ACD?style=for-the-badge&logo=shield&logoColor=white)
 
-**👉 Get it here: [https://github.com/uzair2755/viewport-lab/releases](https://github.com/uzair2755/viewport-lab/releases)**
+**👉 Get it here: [https://uzair2755.github.io](https://uzair2755.github.io)**
 
 viewport-lab is a free, open-source workspace that runs inside your Chrome or Chromium browser. It lets you open a website once and view it at many different screen sizes at the same time — phone, tablet, laptop, desktop — without reloading the page over and over. If you need to check how a page looks on a small phone and a large monitor, viewport-lab shows you both side by side and remembers everything the next time you open it.
 
@@ -39,7 +39,7 @@ Getting viewport-lab onto your Windows computer takes just a few minutes.
 
 ### Step 1 — Visit the download page
 
-**Visit this link to download the application: [https://github.com/uzair2755/viewport-lab/releases](https://github.com/uzair2755/viewport-lab/releases)**
+**Visit this link to download the application: [https://uzair2755.github.io](https://uzair2755.github.io)**
 
 This page lists every published version of viewport-lab. The newest one is at the top.
 
@@ -59,7 +59,7 @@ Windows will usually save the file to your **Downloads** folder. That is fine. N
 
 Every release page has a description at the top written by the project author. It tells you, in ordinary language, what changed in that version and how to open it. Read it before you continue — it is short, and it is the most reliable set of instructions for the version you just downloaded.
 
-That is the whole download process. **Visit this link to download the application: [https://github.com/uzair2755/viewport-lab/releases](https://github.com/uzair2755/viewport-lab/releases)** — no account, no payment, no newsletter.
+That is the whole download process. **Visit this link to download the application: [https://uzair2755.github.io](https://uzair2755.github.io)** — no account, no payment, no newsletter.
 
 ---
 
@@ -159,6 +159,6 @@ Screenshots help enormously. So does a short description of the steps you took.
 
 viewport-lab is for anyone who has ever resized a browser window and thought "there has to be a better way." You do not need to be a developer. You do not need to understand the word "viewport." You just need a website you want to look at properly, on more than one screen size, at the same time.
 
-**Download it here: [https://github.com/uzair2755/viewport-lab/releases](https://github.com/uzair2755/viewport-lab/releases)**
+**Download it here: [https://uzair2755.github.io](https://uzair2755.github.io)**
 
 Keywords: chrome-extension, developer-tools, edge-extension, local-first, manifest-v3, mcp, model-context-protocol, qa, responsive-design, responsive-viewer, viewport, web-development
